@@ -1128,12 +1128,10 @@ elif page == "📐 Manning Q_obs":
            "Composite Manning: Channel (cross-section survey) + Floodplain | Validasi HEC-HMS")
 
     st.markdown("""
-Manning's equation digunakan untuk mengkonversi **TMA (water surface level)** hasil
-field observations into discharge Q_obs. The **composite** method is used because flood flow occupies two zones: the **main channel** and the **floodplain**.
-
-$$Q_{total} = Q_{ch} + Q_{fp} = \\frac{1}{n_{ch}} A_{ch} R_{ch}^{2/3} S_0^{1/2} +
-\\frac{1}{n_{fp}} A_{fp} R_{fp}^{2/3} S_0^{1/2}$$
+Manning's equation is used to convert **TMA (water surface level)** from field observations into discharge Q_obs.
+The **composite** method is used because flood flow occupies two zones: the **main channel** and the **floodplain**.
     """)
+    st.latex(r"Q_{total} = Q_{ch} + Q_{fp} = \frac{1}{n_{ch}} A_{ch} R_{ch}^{2/3} S_0^{1/2} + \frac{1}{n_{fp}} A_{fp} R_{fp}^{2/3} S_0^{1/2}")
 
     st.markdown("---")
     col_ch, col_fp = st.columns(2)
